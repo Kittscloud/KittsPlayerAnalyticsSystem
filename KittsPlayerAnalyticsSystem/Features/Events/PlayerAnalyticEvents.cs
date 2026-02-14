@@ -18,4 +18,3 @@ internal sealed class PlayerAnalyticEvents : CustomEventsHandler
             ev.Player.AddPlayerAnalytic(PlayerAnalyticsType.Left);
     }
 }
-

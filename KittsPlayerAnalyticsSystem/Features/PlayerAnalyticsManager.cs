@@ -13,7 +13,7 @@ public static class PlayerAnalyticsManager
 {
     #region Adding PlayerAnalytic
     /// <summary>
-    /// Action called when an infraction is added.
+    /// Action called when an <see cref="PlayerAnalyticData"/> is added.
     /// </summary>
     public static event Action<PlayerAnalyticData> PlayerAnalyticAdded;
 

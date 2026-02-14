@@ -1,8 +1,8 @@
 ﻿namespace KittsPlayerAnalyticsSystem.Features.Enums;
 
-public enum PlayerAnalyticsType
+public enum PlayerAnalyticsType : ushort
 {
-    Joined,
-    Left,
-    Other
+    Joined = 1,
+    Left = 2,
+    Other = 3
 }
