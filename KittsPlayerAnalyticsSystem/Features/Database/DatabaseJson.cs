@@ -1,4 +1,5 @@
-﻿using KittsPlayerAnalyticsSystem.Features.Enums;
+﻿#if !MONGODB
+using KittsPlayerAnalyticsSystem.Features.Enums;
 using KittsPlayerAnalyticsSystem.Features.Models;
 using LabApi.Loader;
 using Newtonsoft.Json;
@@ -99,3 +100,4 @@ internal static class DatabaseJson
             _ => DateTime.UtcNow.AddDays(-1)
         };
 }
+#endif
